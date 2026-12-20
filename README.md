@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Fizik bilmeyen biri için, adım adım: bir gama ışınının peşine düş.</b><br>
-  Laboratuvarı 3B gez, dersleri oku, HPGe dedektörüyle ilk spektrumunu simülasyonda al.
+  Laboratuvarı 3B gez, dersleri oku, yüksek saflıkta germanyum (HPGe) dedektörüyle ilk gama spektrumunu simülasyonda al.
 </p>
 
 <p align="center">
@@ -26,10 +26,10 @@
 
 ## Neden?
 
-Akdeniz Üniversitesi Fizik Bölümü'ndeki nükleer fizik laboratuvarına ilk kez giren bir lisans öğrencisi
+Akdeniz Üniversitesi Fizik Bölümündeki nükleer fizik laboratuvarına ilk kez giren bir lisans öğrencisi
 çoğu zaman cihazların ne olduğunu, hangi sırayla açıldığını ve neyi ölçtüğünü bilmez. Bu site, laboratuvarı
 hiç görmemiş ve fizik temeli zayıf biri için hazırlandı: önce gez, sonra oku, sonra simülasyonda kendin dene.
-Hata yapmanın bedeli yok; her hatanın nedenini anlatır.
+Hata yapmanın bedeli yok; site her hatanın nedenini açıklar.
 
 ## Neler var?
 
@@ -38,12 +38,12 @@ Hata yapmanın bedeli yok; her hatanın nedenini anlatır.
     <td width="50%" valign="top">
       <img alt="Laboratuvarın 3B modeli: birinci şahıs gezinti, sağda envanter paneli" src="readme/lab.jpg"><br>
       <b>Laboratuvarı gez</b><br>
-      Odanın 3B modeli, fotoğraflardan ölçülerek kuruldu. Birinci şahıs dolaş, cihaza tıkla, ne olduğunu ve kılavuzunu aç. Telefonda dokunmatik joystick.
+      Odanın 3B modeli, fotoğraflardan çıkarılan yaklaşık ölçülerle kuruldu. Kendi gözünden dolaş, cihaza tıkla; ne işe yaradığını gör ve kılavuzunu aç. Telefonda dokunmatik yön kolu var.
     </td>
     <td width="50%" valign="top">
       <img alt="Ders 1: atom, çekirdek ve radyasyon; benzetmeli anlatım ve şema" src="readme/ders.jpg"><br>
       <b>Öğren: 14 ders</b><br>
-      Atomdan gama spektroskopisine kadar sıfırdan. Formül en aza indirildi, her kavram bir şema ve günlük hayattan bir benzetmeyle anlatılır.
+      Atomdan gama spektroskopisine kadar sıfırdan. Formüller en aza indirildi; her kavram bir şema ve günlük hayattan bir benzetmeyle anlatılır.
     </td>
   </tr>
   <tr>
@@ -62,12 +62,12 @@ Hata yapmanın bedeli yok; her hatanın nedenini anlatır.
     <td width="50%" valign="top">
       <img alt="Cihaz kılavuzları listesi" src="readme/kilavuz.jpg"><br>
       <b>Cihaz kılavuzları</b><br>
-      Her cihaz için Türkçe kılavuz: ne işe yarar, fiziği nedir, adım adım kullanımı, zarar vermemek için dikkat edilecekler. Bilgiler üretici belgelerinden, kaynak gösterilerek.
+      Her cihaz için Türkçe kılavuz: ne işe yarar, fiziği nedir, adım adım kullanımı, zarar vermemek için dikkat edilecekler. Bilgiler üretici belgelerinden alındı, kaynakları gösterildi.
     </td>
     <td width="50%" valign="top">
       <img alt="Telefonda Ölçüm yap: alt sekmeler ve büyük dokunma hedefleri" src="readme/telefon.jpg"><br>
       <b>Telefon ve tablet</b><br>
-      Bütün sayfalar telefona göre düzenlendi: alt sekme çubuğu, 44 px dokunma hedefleri, yatay ekran düzeni.
+      Bütün sayfalar telefona göre düzenlendi: alt sekme çubuğu, parmakla rahat basılan büyük düğmeler, yatay ekran düzeni.
     </td>
   </tr>
 </table>
@@ -83,10 +83,10 @@ Başvuru bölümünde envanter, kılavuzlar, sözlük ve **basılı klasör** va
 
 ## Bu depo
 
-Bu depoda sitenin **derlenmiş** dosyaları var; GitHub Pages buradan yayımlar. Kaynak kod ayrı bir depoda tutuluyor.
+Bu depoda sitenin **derlenmiş** dosyaları var; site GitHub Pages ile buradan yayımlanır. Kaynak kod ayrı bir depoda tutuluyor.
 
 - `index.html`, `dersler/`, `kilavuzlar/`, `olcum/`, `gorevler/`, `basvuru/`: sayfalar
-- `gez/`: 3B laboratuvar (three.js)
+- `laboratuvar/`: 3B gezinti sayfası; `gez/`: gezintinin kendisi (three.js)
 - `basili/`: yazdırılabilir sürüm ve PDF'ler
 - `readme/`: bu dosyadaki görseller
 
@@ -100,14 +100,15 @@ and Turkish manuals for every instrument, plus a printable PDF binder. For educa
 
 ## Lisans
 
-**İçerik: [CC BY-SA 4.0](LICENSE).** Dersler, metinler, sorular, çizimler, şemalar ve ekran görüntüleri
-Creative Commons Atıf-AynıLisanslaPaylaş 4.0 lisansıyla paylaşılır:
+**İçerik: [CC BY-SA 4.0](LICENSE).** Dersler, kılavuzlar, sorular, çizimler, şemalar, PDF belgeleri ve ekran görüntüleri Creative Commons Atıf-AynıLisanslaPaylaş 4.0 lisansıyla paylaşılır.
+HTML sayfalarının içindeki metinler de bu kapsamdadır.
 
 - **Serbestsin:** kopyalayabilir, dağıtabilir, değiştirebilir, üzerine yenisini yapabilirsin; ticari kullanım dahil.
-- **Atıf zorunlu:** kaynağı belirtmeli, değişiklik yaptıysan bunu söylemelisin. Atıf: *Mehmet Yiğit Kasap, Nükleer Fizik Laboratuvarı sanal laboratuvarı, https://yigitkasap.github.io/nukleer-fizik-laboratuvari/*.
-- **Aynı lisansla paylaşma zorunlu:** türettiğin içeriği de CC BY-SA 4.0 ile herkese açık paylaşmak zorundasın.
+- **Atıf zorunlu:** kaynağı belirtmeli, değişiklik yaptıysan bunu söylemelisin. Atıf: *Mehmet Yiğit Kasap, Nükleer Fizik Laboratuvarı · Sanal laboratuvar ve el kitabı, https://yigitkasap.github.io/nukleer-fizik-laboratuvari/*.
+- **Aynı lisansla paylaşma zorunlu:** türettiğin içeriği başkalarıyla paylaşırsan, onu da CC BY-SA 4.0 (ya da uyumlu bir lisans) ile paylaşmak zorundasın; kapalı bir lisansa çeviremezsin.
 
-**Yazılım kodu: © 2026 Mehmet Yiğit Kasap, tüm hakları saklıdır.** Bu depodaki derlenmiş kod (HTML yapısı, JavaScript, CSS)
-CC BY-SA kapsamında değildir; izinsiz kopyalanamaz ve yeniden kullanılamaz.
+**Yazılım kodu: © 2026 Mehmet Yiğit Kasap, tüm hakları saklıdır.** Kök dizindeki `LICENSE` dosyası yalnız içeriği kapsar.
+Sayfa şablonları, CSS, JavaScript ve 3B sahne kodu CC BY-SA 4.0 kapsamında değildir; yazılı izin olmadan kopyalanamaz,
+değiştirilemez ve yeniden kullanılamaz.
 
 Üçüncü taraf kütüphaneler ve yazı tipleri kendi lisanslarındadır: [NOTICE.md](NOTICE.md).
